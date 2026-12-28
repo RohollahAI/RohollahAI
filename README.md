@@ -1,9 +1,11 @@
 
+
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Rohollah | Kordi Lab"/>
+  <img src="./banner.png" alt="Rohollah AI" width="100%" />
 </div>
 
-## Hi there 👋
+
+
 
 <!--
 **RohollahAI/RohollahAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
