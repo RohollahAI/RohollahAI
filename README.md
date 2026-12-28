@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./banner.png" width="100%" alt="Rohollah | Kordi Lab"/>
+  <img src="./banner.gif" width="100%" alt="Rohollah | Kordi Lab"/>
 </div>
 
 ## Hi there 👋
